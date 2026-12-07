@@ -4,8 +4,8 @@
     "name": "Medical Oxygen",
     "code": "O2-E",
     "unit": "E-Cylinder",
-    "price": 150,
-    "stock": 1036,
+    "price": 850,
+    "stock": 12,
     "category": "Oxygen",
     "description": "E-size medical oxygen cylinder"
   },
@@ -14,10 +14,10 @@
     "name": "Medical Oxygen",
     "code": "O2-H",
     "unit": "H-Cylinder",
-    "price": 50,
-    "stock": 591,
+    "price": 2400,
+    "stock": 6,
     "category": "Oxygen",
-    "description": "Mobile Oxygen"
+    "description": "H-size medical oxygen cylinder"
   },
   {
     "id": "p3",
@@ -25,7 +25,7 @@
     "code": "O2-D",
     "unit": "D-Cylinder",
     "price": 450,
-    "stock": 14,
+    "stock": 15,
     "category": "Oxygen",
     "description": "D-size medical oxygen cylinder"
   },
