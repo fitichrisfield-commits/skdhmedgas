@@ -948,5 +948,30 @@
     "paymentMethod": "Cash",
     "notes": "",
     "status": "unpaid"
+  },
+  {
+    "id": "1796632769065-q181m",
+    "invoiceNo": "OXY-2026-00040",
+    "date": "2026-12-07T08:39:29.065Z",
+    "dueDate": "2026-12-07T08:39:29.065Z",
+    "customerName": "Effiduase Government Hospital",
+    "customerAddress": "Sekyere East District, Ashanti Region",
+    "customerPhone": "024 624 5244",
+    "items": [
+      {
+        "id": "p1",
+        "name": "Medical Oxygen",
+        "code": "O2-E",
+        "unit": "E-Cylinder",
+        "qty": 8,
+        "price": 150
+      }
+    ],
+    "discount": 0,
+    "amountPaid": 0,
+    "balance": 1200,
+    "paymentMethod": "Cash",
+    "notes": "",
+    "status": "unpaid"
   }
 ]
